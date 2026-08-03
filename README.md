@@ -102,7 +102,7 @@ The dataset contains Apple iPhone sales transaction records with the following i
 
 **Harshit Pal**
 
-- 💼 LinkedIn: *(Add your LinkedIn profile link)*
+- 💼 LinkedIn: https://www.linkedin.com/in/harshit-pal-764585413/
 - 💻 GitHub: https://github.com/HarshitDataLab
 
 ---
